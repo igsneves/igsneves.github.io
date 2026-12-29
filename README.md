@@ -1,4 +1,4 @@
-### Portfólio Pessoal — Igor Neves
+## Portfólio Pessoal — Igor Neves
 
 Este repositório contém o código-fonte do meu portfólio pessoal, desenvolvido para apresentar meus projetos, habilidades técnicas, formação acadêmica e trajetória na área de Engenharia de Software.
 
