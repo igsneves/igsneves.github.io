@@ -1,0 +1,1 @@
+export const skills = ['Java', 'Python', 'JavaScript', 'React', 'HTML', 'CSS', 'SQL']
