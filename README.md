@@ -1,16 +1,23 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050b18,100:2563eb&height=220&section=header&text=Igor%20da%20Silva%20Neves&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL%20STACK&descAlignY=60" />
 
-Currently, two official plugins are available:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=700&height=60&lines=Ol%C3%A1%2C+eu+sou+Igor+Neves!;Estudante+de+Engenharia+de+Software;Java+%7C+Python+%7C+JavaScript;Tecnologia+resolvendo+problemas+reais" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+<p>
+  <a href="https://igsneves.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-2563eb?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/igor-neves-6246182b7/"><img src="https://img.shields.io/badge/LinkedIn-0e7490?style=for-the-badge" /></a>
+  <a href="mailto:igornevesreg@gmail.com"><img src="https://img.shields.io/badge/E--mail-1e3a8a?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-## React Compiler
+</div>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the Oxlint configuration
+## 🛠️ Tecnologias
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,py,js,html,css,mysql,maven,git,github,idea" />
+</div>
+
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050b18,100:2563eb&height=100&section=footer" />
