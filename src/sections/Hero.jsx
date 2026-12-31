@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { skills } from '../data/skills'
 
-const frases = ['soluções digitais.', 'aplicações web.', 'projetos reais.']
+const frases = ['Desenvolvedor Full Stack — Java/Spring & React', 'Criador de aplicações web', 'Estudante de Engenharia de Software']
 
 export default function Hero() {
   const [i, setI] = useState(0)
@@ -38,25 +38,35 @@ export default function Hero() {
       <div className="hero-texto">
         <p className="ola">Olá, eu sou</p>
         <h1>Igor Neves</h1>
-        <h2>Desenvolvo <span>{texto}</span></h2>
+        <h2><span>{texto}</span></h2>
         <p>
-          Estudante de Engenharia de Software, interessado em tecnologia,
-          desenvolvimento e criação de soluções.
+            Construo sistemas que resolvem problemas reais: da gestão de
+            finanças pessoais a uma loja de camisas de times. Hoje equilibro
+             faculdade, trabalho na administração pública e projetos freelance.
         </p>
+        <div className="disponivel">Disponível para novos projetos</div>
         <div className="botoes">
           <a href="#projetos" className="botao principal">Ver projetos</a>
           <a href="https://github.com/igsneves" className="botao" target="_blank" rel="noreferrer">GitHub</a>
         </div>
       </div>
 
-      <div className="orbita" aria-hidden="true">
-        <strong>IN</strong>
-        {skills.map((skill, n) => (
-          <span key={skill} style={{ '--angulo': `${(360 / skills.length) * n}deg` }}>
-            <em>{skill}</em>
-          </span>
-        ))}
-      </div>
-    </section>
-  )
-}
+                  <div className="orbita" aria-hidden="true">
+                    <div className="radar" />
+                    <div className="anel" />
+                    <a href="https://www.linkedin.com/in/igor-neves-6246182b7/" className="perfil" target="_blank" rel="noreferrer" aria-label="LinkedIn de Igor Neves">
+                        <strong>IN</strong>
+                        <b className="online">ONLINE</b>
+                    </a>
+                    <code className="c1">&lt;/&gt;</code>
+                    <code className="c2">{'{ }'}</code>
+                    <code className="c3">01</code>
+                    {skills.map((skill, n) => (
+                      <span key={skill} style={{ '--angulo': `${(360 / skills.length) * n}deg` }}>
+                        <em style={{ animationDelay: `${n * 0.4}s` }}>{skill}</em>
+                      </span>
+                    ))}
+                  </div>
+                </section>
+              )
+            }

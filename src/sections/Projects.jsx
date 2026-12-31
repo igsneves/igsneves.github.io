@@ -7,7 +7,7 @@ export default function Projects() {
       <div className="cards">
         {projects.map((projeto) => (
           <article key={projeto.nome} className="card">
-            <h4>{projeto.nome}</h4>
+            <h4>{projeto.icone} {projeto.nome}</h4>
             <p>{projeto.descricao}</p>
             <ul>
               {projeto.tecnologias.map((t) => <li key={t}>{t}</li>)}
