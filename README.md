@@ -1,23 +1,32 @@
-<div align="center">
+# Portfólio | Igor Neves
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050b18,100:2563eb&height=220&section=header&text=Igor%20da%20Silva%20Neves&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL%20STACK&descAlignY=60" />
+Site com meus projetos, tecnologias, trajetória e certificados.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=700&height=60&lines=Ol%C3%A1%2C+eu+sou+Igor+Neves!;Estudante+de+Engenharia+de+Software;Java+%7C+Python+%7C+JavaScript;Tecnologia+resolvendo+problemas+reais" />
+🔗 **Acesse:** [igsneves.github.io](https://igsneves.github.io/)
 
-<p>
-  <a href="https://igsneves.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-2563eb?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/igor-neves-6246182b7/"><img src="https://img.shields.io/badge/LinkedIn-0e7490?style=for-the-badge" /></a>
-  <a href="mailto:igornevesreg@gmail.com"><img src="https://img.shields.io/badge/E--mail-1e3a8a?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+## Funcionalidades
 
-</div>
+- Fundo animado com partículas
+- Projetos com link para o código
+- Certificados para visualização
+- Contato por e-mail, LinkedIn e GitHub
+- Layout responsivo
 
+## Tecnologias
 
-## 🛠️ Tecnologias
+React · Vite · JavaScript · CSS3 · GitHub Actions · GitHub Pages
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,py,js,html,css,mysql,maven,git,github,idea" />
-</div>
+## Como executar
 
+```bash
+git clone https://github.com/igsneves/igsneves.github.io.git
+cd igsneves.github.io
+npm install
+npm run dev
+```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050b18,100:2563eb&height=100&section=footer" />
+## Autor
+
+**Igor da Silva Neves**, estudante de Engenharia de Software na UMC.
+
+[LinkedIn](https://www.linkedin.com/in/igor-neves-6246182b7/) · [GitHub](https://github.com/igsneves) · [E-mail](mailto:igornevesreg@gmail.com)
